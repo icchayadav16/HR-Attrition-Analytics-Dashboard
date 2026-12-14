@@ -1,16 +1,14 @@
-# HR Attrition Analytics Dashboard 📊
+# 📊 HR Attrition and Headcount Dashboard
 
-An interactive **Human Resource Analytics Dashboard** developed using Microsoft Power BI to analyse employee attrition, understand workforce trends, and identify factors affecting employee retention.
-
----
+An interactive **Human Resource Analytics Dashboard** developed using Microsoft Power BI to analyse employee attrition, understand workforce trends, and identify factors associated with employee turnover.
 
 ## 📌 Project Overview
 
 Employee attrition is an important challenge for organisations because it affects workforce stability, productivity, and recruitment costs.
 
-This project uses the IBM HR Analytics Employee Attrition dataset to explore employee information, identify attrition patterns, and present meaningful insights through interactive Power BI dashboards.
+This project uses the **IBM HR Analytics Employee Attrition Dataset** to explore employee information, identify attrition patterns, and present meaningful insights through interactive Power BI dashboards.
 
-The dashboard helps HR teams understand why employees leave and identify areas where employee retention can be improved.
+The dashboard helps understand why employees leave and identify areas where employee retention can be improved.
 
 ## 🎯 Project Objectives
 
@@ -40,7 +38,7 @@ Explores employee attrition across departments, job roles, demographics, and oth
 
 ### 3. Retention Levers
 
-Highlights factors associated with employee attrition, helping identify areas that may require attention to improve retention.
+Highlights factors associated with employee attrition and identifies areas that may require attention to improve employee retention.
 
 ![Retention Levers](retention-levers.png)
 
@@ -67,7 +65,7 @@ The dataset contains employee-related information used to analyse workforce patt
 | Target Variable | Attrition |
 | Analysis Tool | Microsoft Power BI |
 
-The dataset includes information such as:
+### Dataset Attributes
 
 - Age
 - Gender
@@ -121,18 +119,20 @@ Examples include:
 
 ### 4. Data Modelling
 
-The prepared data was organised for analysis and used to create relationships and measures required for the dashboard.
+The prepared data was organised for analysis and used to create the measures required for the dashboard.
 
 ### 5. DAX Measures
 
 DAX (Data Analysis Expressions) was used to calculate important HR metrics.
 
 **Total Employees**
+
 ```dax
 Total Employees = COUNTROWS('HR DATA')
 ```
 
 **Attrition Count**
+
 ```dax
 Attrition Count =
 CALCULATE(
@@ -142,6 +142,7 @@ CALCULATE(
 ```
 
 **Active Employees**
+
 ```dax
 Active Employees =
 CALCULATE(
@@ -151,6 +152,7 @@ CALCULATE(
 ```
 
 **Attrition Rate**
+
 ```dax
 Attrition Rate =
 DIVIDE(
@@ -218,9 +220,9 @@ Based on the analysis, the following recommendations can be considered:
 
 ## ▶️ How to View the Project
 
-1. Open or download the `bi_assignment.pbix` file from this repository.
+1. Download the `bi_assignment.pbix` file from this repository.
 2. Open it using Microsoft Power BI Desktop.
-3. Explore the dashboard pages.
+3. Explore the different dashboard pages.
 4. Use the available filters and visualisations to analyse employee attrition.
 
 **Note:** Microsoft Power BI Desktop is required to open and interact with the `.pbix` file.
@@ -229,7 +231,7 @@ Based on the analysis, the following recommendations can be considered:
 
 ## 📚 Learning Outcomes
 
-Through this project, we gained practical experience in:
+Through this project, I gained practical experience in:
 
 - Working with real-world HR datasets.
 - Data cleaning and transformation using Power Query.
@@ -241,19 +243,19 @@ Through this project, we gained practical experience in:
 
 ---
 
-## 👩‍💻 Contributor
+## 👩‍💻 Author
 
-- **Iccha Yadav**
+**Iccha Yadav**
 
 **Course:** M.Sc. Computer Science  
-**Project:** Business Intelligence – HR Attrition Analytics Dashboard
+**Project:** Business Intelligence – HR Attrition and Headcount Dashboard
 
 ---
 
 ## ⭐ Conclusion
 
-The HR Attrition Analytics Dashboard demonstrates how Business Intelligence tools can transform employee data into meaningful insights.
+The HR Attrition and Headcount Dashboard demonstrates how Business Intelligence tools can transform employee data into meaningful insights.
 
 By analysing employee demographics, job roles, overtime, income, and job satisfaction, the project helps identify attrition patterns and areas where organisations can focus their employee retention efforts.
 
-The project provided practical experience in data analysis, data visualisation, Power BI, Power Query, and DAX.
+This project provided practical experience in data analysis, data visualisation, Microsoft Power BI, Power Query, and DAX.
