@@ -1,61 +1,52 @@
 # HR Attrition Analytics Dashboard 📊
 
-<p align="center">
-  <b>HR Attrition & Headcount Analysis using Microsoft Power BI</b>
-</p>
-
-<p align="center">
-  An interactive Business Intelligence project to analyze employee attrition, workforce trends and HR insights.
-</p>
+An interactive **Human Resource Analytics Dashboard** developed using Microsoft Power BI to analyse employee attrition, understand workforce trends, and identify factors affecting employee retention.
 
 ---
 
 ## 📌 Project Overview
 
-The **HR Attrition Analytics Dashboard** is a Business Intelligence project developed using Microsoft Power BI.
+Employee attrition is an important challenge for organisations because it affects workforce stability, productivity, and recruitment costs.
 
-The project analyzes employee data to understand attrition patterns, identify factors associated with employee turnover and present meaningful insights through interactive dashboards.
+This project uses the IBM HR Analytics Employee Attrition dataset to explore employee information, identify attrition patterns, and present meaningful insights through interactive Power BI dashboards.
 
-The dashboard helps HR teams understand workforce trends, identify potential retention issues and make data-driven decisions.
+The dashboard helps HR teams understand why employees leave and identify areas where employee retention can be improved.
 
 ## 🎯 Project Objectives
 
-- Analyze employee attrition patterns.
-- Understand workforce trends and employee distribution.
-- Identify factors associated with employee turnover.
-- Analyze the relationship between overtime, income, satisfaction and attrition.
-- Present HR insights through interactive visualizations.
-- Support better employee retention and HR decision-making.
+- Analyse employee attrition and workforce distribution.
+- Calculate the overall employee attrition rate.
+- Identify departments and job roles with higher attrition.
+- Understand the relationship between overtime, job satisfaction, income, and attrition.
+- Analyse employee demographics and job-related factors.
+- Present HR insights through interactive visualisations.
+- Suggest possible strategies to improve employee retention.
 
 ---
 
 ## 🖥️ Dashboard Preview
 
-![HR Executive Overview](dashboard-overview.png)
-
-## 📊 Dashboard Pages
-
 ### 1. HR Executive Overview
 
-Provides an overall picture of the workforce through key performance indicators, employee attrition metrics and department-wise analysis.
+Provides a summary of the organisation's workforce, including total employees, active employees, attrition count, and attrition rate.
 
 ![HR Executive Overview](dashboard-overview.png)
 
-### 2. Attrition Deep Dive
+### 2. Attrition Analysis
 
-Explores employee attrition patterns and factors associated with employees leaving the organization.
+Explores employee attrition across departments, job roles, demographics, and other employee-related factors.
 
-![Attrition Deep Dive](attrition_analysis.png)
+![Attrition Analysis](attrition_analysis.png)
 
 ### 3. Retention Levers
 
-Highlights factors that HR can investigate to improve employee retention, including overtime, stock options and job satisfaction.
+Highlights factors associated with employee attrition, helping identify areas that may require attention to improve retention.
 
 ![Retention Levers](retention-levers.png)
 
 ### 4. Employee Details
 
-Provides detailed employee-level information through a drill-through report page.
+Provides a detailed view of employee information to support further HR analysis.
 
 ![Employee Details](employee-details.png)
 
@@ -63,67 +54,78 @@ Provides detailed employee-level information through a drill-through report page
 
 ## 📂 Dataset Information
 
-**Dataset:** IBM HR Analytics Employee Attrition
+**Dataset:** IBM HR Analytics Employee Attrition Dataset
 
-| Description | Details |
+The dataset contains employee-related information used to analyse workforce patterns and employee attrition.
+
+| Dataset Information | Details |
 |---|---|
-| Total Employee Records | 1,470 |
+| Dataset Name | IBM HR Analytics Employee Attrition |
+| Total Records | 1,470 employees |
 | Original Columns | 35 |
-| Dataset Format | Excel / CSV source data |
-| Domain | Human Resources |
-| Tool | Microsoft Power BI |
+| File Format | Excel (.xlsx) |
+| Target Variable | Attrition |
+| Analysis Tool | Microsoft Power BI |
 
-The dataset contains employee information such as:
+The dataset includes information such as:
 
 - Age
+- Gender
 - Department
 - Job Role
 - Monthly Income
 - Job Satisfaction
-- Work-Life Balance
-- Overtime
 - Years at Company
-- Stock Option Level
+- OverTime
 - Attrition Status
 
 ---
 
-## 🛠️ Tools & Technologies
+## 🛠️ Tools and Technologies Used
 
-- **Microsoft Power BI Desktop** – Dashboard development and visualization.
-- **Power Query Editor** – Data cleaning and transformation.
-- **DAX (Data Analysis Expressions)** – Calculations and measures.
-- **Microsoft Excel** – Dataset storage and handling.
-- **IBM HR Analytics Dataset** – Employee attrition data.
+| Tool / Technology | Purpose |
+|---|---|
+| Microsoft Power BI Desktop | Dashboard development and data visualisation |
+| Power Query Editor | Data cleaning and transformation |
+| DAX | Creating calculated measures |
+| Microsoft Excel | Dataset storage and initial inspection |
+| IBM HR Analytics Dataset | Source of employee data |
 
 ---
 
 ## ⚙️ Project Methodology
 
-### 1. Data Acquisition
-Downloaded and imported the IBM HR Analytics Employee Attrition dataset into Power BI.
+### 1. Data Collection
+
+The IBM HR Analytics Employee Attrition dataset was collected in Excel format and imported into Power BI.
 
 ### 2. Data Cleaning
-Used Power Query Editor to:
-- Check column quality and data distribution.
-- Check for duplicate employee records.
-- Remove unnecessary columns.
-- Rename the data table to HR DATA.
+
+Power Query Editor was used to inspect and prepare the dataset for analysis.
+
+The process included:
+- Checking column names and data types.
+- Inspecting missing and duplicate values.
+- Preparing the dataset for analysis.
+- Ensuring consistent data formats.
 
 ### 3. Data Transformation
-Created four conditional columns:
+
+Additional categories were created to make the analysis easier and more meaningful.
+
+Examples include:
 - Age Group
 - Tenure Group
 - Income Group
 - Job Level Category
 
-### 4. Data Modeling
-Checked the data types and model structure. The project uses one flat employee table, so additional relationships were not required.
+### 4. Data Modelling
+
+The prepared data was organised for analysis and used to create relationships and measures required for the dashboard.
 
 ### 5. DAX Measures
-Created measures to calculate important HR metrics.
 
-Examples:
+DAX (Data Analysis Expressions) was used to calculate important HR metrics.
 
 **Total Employees**
 ```dax
@@ -151,33 +153,51 @@ CALCULATE(
 **Attrition Rate**
 ```dax
 Attrition Rate =
-DIVIDE([Attrition Count], [Total Employees], 0)
+DIVIDE(
+    [Attrition Count],
+    [Total Employees],
+    0
+)
 ```
 
 ### 6. Dashboard Development
-Created four interactive report pages using cards, charts, slicers, Key Influencers, Decomposition Tree and drill-through functionality.
+
+Interactive dashboards were created to present workforce information, attrition trends, employee details, and retention-related insights.
 
 ---
 
-## 📈 Key Project Insights
+## 📈 Key Findings and Insights
 
-- Overall employee attrition rate is approximately **16.1%**.
-- A total of 237 employees have left the organization.
-- Employees working overtime show an attrition rate of approximately **30.5%**, compared with about 10% for employees not working overtime.
-- Research & Development has notable attrition, particularly among Laboratory Technicians working overtime.
-- Employees with no stock options show higher attrition in the analysis.
-- Lower income and job satisfaction are associated with higher attrition.
-- The analysis identified **97 active employees** with high-risk signals based on overtime and low job satisfaction.
+The analysis highlighted the following findings:
+
+1. **Overall Attrition:** Approximately 16.1% attrition was observed, representing 237 employees who left the organisation.
+
+2. **Overtime:** Employees working overtime showed a higher attrition rate of approximately 30.5%, compared with approximately 10% among employees not working overtime.
+
+3. **Department Analysis:** Research and Development showed notable attrition patterns.
+
+4. **Job Role Analysis:** Laboratory Technicians working overtime were identified as an area of concern.
+
+5. **Stock Options:** Employees without stock options showed higher attrition patterns.
+
+6. **Income and Job Satisfaction:** Lower income and lower job satisfaction were associated with higher attrition patterns.
+
+7. **Employee Retention:** 97 active employees were flagged as potentially at risk based on overtime and low job satisfaction indicators.
+
+*These findings represent patterns in the available dataset and do not establish that any single factor directly causes employee attrition.*
 
 ---
 
 ## 💡 Recommendations
 
-1. Review overtime distribution and workload management.
-2. Investigate retention challenges in the Research & Development department.
-3. Review employee benefits and stock option opportunities.
-4. Monitor job satisfaction and employee feedback.
-5. Identify employees who may need additional HR support.
+Based on the analysis, the following recommendations can be considered:
+
+- Review overtime distribution and workload management.
+- Improve employee engagement and job satisfaction.
+- Review compensation and employee benefits.
+- Pay attention to departments and job roles showing higher attrition.
+- Introduce employee feedback and retention initiatives.
+- Monitor employee satisfaction and workforce trends regularly.
 
 ---
 
@@ -185,57 +205,55 @@ Created four interactive report pages using cards, charts, slicers, Key Influenc
 
 | File Name | Description |
 |---|---|
-| `bi_assignment.pbix` | Interactive Power BI dashboard |
-| `IBM HR Analytics dataset.xlsx` | Employee analytics dataset |
-| `BUSINESS_INTELLIGENCE_PROJECT.pdf` | Complete project documentation |
+| `bi_assignment.pbix` | Power BI dashboard project file |
+| `BUSINESS_INTELLIGENCE_PROJECT.pdf` | Detailed project documentation |
+| `IBM HR Analytics dataset.xlsx` | Dataset used for analysis |
+| `README.md` | Project overview and documentation |
 | `dashboard-overview.png` | Executive overview screenshot |
-| `attrition_analysis.png` | Attrition deep dive screenshot |
+| `attrition_analysis.png` | Attrition analysis screenshot |
 | `retention-levers.png` | Retention analysis screenshot |
 | `employee-details.png` | Employee details screenshot |
 
 ---
 
-## 🚀 How to View the Project
+## ▶️ How to View the Project
 
-1. Download the `bi_assignment.pbix` file from this repository.
-2. Open the file using Microsoft Power BI Desktop.
-3. If Power BI requests the source dataset, download `IBM HR Analytics dataset.xlsx` and reconnect the data source if necessary.
-4. Explore the four dashboard pages.
-5. Use the available filters and interactive visualizations to analyze employee attrition.
+1. Open or download the `bi_assignment.pbix` file from this repository.
+2. Open it using Microsoft Power BI Desktop.
+3. Explore the dashboard pages.
+4. Use the available filters and visualisations to analyse employee attrition.
 
----
-
-## ⚠️ Dataset Limitations
-
-- The dataset does not contain a hire-date field, so a true time-series or rolling headcount trend cannot be created.
-- Attrition is recorded as Yes/No, without a voluntary versus involuntary distinction.
-- The analysis is based on the available dataset and its recorded employee attributes.
+**Note:** Microsoft Power BI Desktop is required to open and interact with the `.pbix` file.
 
 ---
 
-## 📚 Challenges & Learning
+## 📚 Learning Outcomes
 
 Through this project, we gained practical experience in:
 
+- Working with real-world HR datasets.
 - Data cleaning and transformation using Power Query.
 - Creating calculated measures using DAX.
-- Designing interactive dashboards in Power BI.
-- Using Key Influencers and Decomposition Tree visuals.
-- Implementing drill-through functionality.
-- Understanding employee attrition patterns through data analysis.
+- Designing interactive Power BI dashboards.
+- Analysing employee attrition patterns.
+- Converting raw data into meaningful business insights.
+- Presenting data-driven recommendations.
 
 ---
 
-## 👩‍💻 Project Contributors
+## 👩‍💻 Contributors
 
-**Iccha Yadav**
+- **Iccha Yadav**
 
-**Project:** HR Attrition and Headcount Dashboard  
-**Domain:** Business Intelligence  
-**Tool:** Microsoft Power BI Desktop
+**Course:** M.Sc. Computer Science  
+**Project:** Business Intelligence – HR Attrition Analytics Dashboard
 
 ---
 
-<p align="center">
-  <b>Thank you for visiting my project! ⭐</b>
-</p>
+## ⭐ Conclusion
+
+The HR Attrition Analytics Dashboard demonstrates how Business Intelligence tools can transform employee data into meaningful insights.
+
+By analysing employee demographics, job roles, overtime, income, and job satisfaction, the project helps identify attrition patterns and areas where organisations can focus their employee retention efforts.
+
+The project provided practical experience in data analysis, data visualisation, Power BI, Power Query, and DAX.
