@@ -109,5 +109,5 @@ Provides detailed employee-level information for further analysis.
 ---
 
 <p align="center">
-  <b>Thank you for visiting our project!</b>
+  <b>Thank you for visiting my project!</b>
 </p>
