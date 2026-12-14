@@ -241,7 +241,7 @@ Through this project, we gained practical experience in:
 
 ---
 
-## 👩‍💻 Contributors
+## 👩‍💻 Contributor
 
 - **Iccha Yadav**
 
